@@ -23,9 +23,28 @@ See [this animation](screenshots/anim.gif) for a demo.
 
 ## Installation
 
-* Open VS Code
-* Open the [extension view](https://code.visualstudio.com/docs/editor/extension-marketplace) by hitting `Ctrl+Shift+X` (or `Cmd+Shift+X`) and install [LDAP Explorer](https://marketplace.visualstudio.com/items?itemName=fengtan.ldap-explorer)
-* Alternatively, hit `Ctrl+P` (or `Cmd+P`) and type `ext install fengtan.ldap-explorer`
+### Install from an extension registry
+
+This extension is published on:
+- [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=fengtan.ldap-explorer)
+- [Open VSX](https://open-vsx.org/extension/fengtan/ldap-explorer)
+
+How to install it:
+1. Open VS Code (or any code editor based on VS Codium)
+2. Open the [extension view](https://code.visualstudio.com/docs/editor/extension-marketplace) by hitting `Ctrl+Shift+X` (or `Cmd+Shift+X`)
+3. Install [LDAP Explorer](https://marketplace.visualstudio.com/items?itemName=fengtan.ldap-explorer)
+
+Alternatively, hit `Ctrl+P` (or `Cmd+P`) and type `ext install fengtan.ldap-explorer`.
+
+### Install from a VSIX package
+
+1. Download the latest `.vsix` package available on the [releases page](https://github.com/fengtan/ldap-explorer/releases)
+2. Open VS Code (or any code editor based on VS Codium)
+3. Open the [extension view](https://code.visualstudio.com/docs/editor/extension-marketplace) by hitting `Ctrl+Shift+X` (or `Cmd+Shift+X`)
+4. Click the three dots at the top and then select **Install from VSIX...** ([screenshot](https://user-images.githubusercontent.com/1483301/202880388-7a264240-76a3-49f7-9552-145573437a67.png))
+5. Select the `.vsix` file you downloaded earlier
+
+Alternatively, run `code --install-extension ldap-explorer-*.vsix`.
 
 ## Usage
 
@@ -160,7 +179,6 @@ If set to `true`, they will be ordered alphabetically by name.
 No support for
 - [LDAP aliases](https://ldapwiki.com/wiki/Alias) - [not supported by ldapjs](https://github.com/ldapjs/node-ldapjs/blob/master/docs/index.md#whats-not-in-the-box)
 - [SASL](https://en.wikipedia.org/wiki/Simple_Authentication_and_Security_Layer) / [GSSAPI](https://en.wikipedia.org/wiki/Generic_Security_Services_Application_Program_Interface) binding - [not supported by ldapjs](https://github.com/ldapjs/node-ldapjs/issues/85)
-
 
 ## Recommended extensions
 

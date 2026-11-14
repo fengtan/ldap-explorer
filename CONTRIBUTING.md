@@ -178,7 +178,7 @@ The dependency graph is located at https://github.com/fengtan/ldap-explorer/netw
 3. Release on [VS Code Marketplace](https://marketplace.visualstudio.com/manage/publishers/fengtan)
     1. Publish extension: `vsce publish` (create a [Personal Access Token](https://dev.azure.com/fengtan/_usersSettings/tokens) by following [these instructions](https://code.visualstudio.com/api/working-with-extensions/publishing-extension#get-a-personal-access-token) if necessary)
     2. Verify the extension was updated on [Marketplace](https://marketplace.visualstudio.com/items?itemName=fengtan.ldap-explorer) and [Extension Hub](https://marketplace.visualstudio.com/manage/publishers/fengtan/extensions/ldap-explorer/hub?_a=manageExtension)
-4. Release on [Open VSX Registry](https://open-vsx.org/) (pending [#100](https://github.com/fengtan/ldap-explorer/issues/100))
+4. Release on [Open VSX Registry](https://open-vsx.org/)
     1. Publish extensions with [these instructions](https://github.com/eclipse/openvsx/wiki/Publishing-Extensions)
     2. Verify the extension was updated on [Open VSX registry](https://open-vsx.org/user-settings/extensions/fengtan/ldap-explorer)
 
