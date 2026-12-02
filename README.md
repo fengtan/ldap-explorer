@@ -1,6 +1,8 @@
 # [LDAP Explorer](https://marketplace.visualstudio.com/items?itemName=fengtan.ldap-explorer)
 
 [![Build](https://github.com/fengtan/ldap-explorer/actions/workflows/build.yml/badge.svg)](https://github.com/fengtan/ldap-explorer/actions/workflows/build.yml)
+[![Visual Studio Marketplace 1.5.2](https://vsmarketplacebadges.dev/version-short/fengtan.ldap-explorer.svg)](https://marketplace.visualstudio.com/items?itemName=fengtan.ldap-explorer)
+[![Open VSX 1.5.2](https://img.shields.io/open-vsx/v/fengtan/ldap-explorer)](https://open-vsx.org/extension/fengtan/ldap-explorer)
 
 [LDAP](https://en.wikipedia.org/wiki/Lightweight_Directory_Access_Protocol) client for [VS Code](https://code.visualstudio.com/).
 
